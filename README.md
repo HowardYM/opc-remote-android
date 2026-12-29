@@ -33,9 +33,7 @@
 | 切换中英文 | 在电脑键盘点「中/英」。若没有切换，点「切换」选择与 Windows 输入法相同的快捷键。 |
 | 找回完整桌面 | 选择「适应屏幕」恢复全景，或用「居中」重新定位。 |
 
-## 测试范围与源码
-
-早期 v0.1.0 曾触发荣耀病毒告警，原因未确认。v0.1.2 已完成静态检查，尚未完成 Android 运行时安全验证、Windows 真机联调和延迟实测。最近任务卡片可能仍显示 RustDesk。
+## 源码与校验
 
 [完整源码与构建说明 · ZIP](https://github.com/HowardYM/opc-remote-android/releases/download/v0.1.2-beta.1/OPC-Remote-v0.1.2-source.zip) · [SHA256 校验清单](https://github.com/HowardYM/opc-remote-android/releases/download/v0.1.2-beta.1/SHA256SUMS.txt)
 
